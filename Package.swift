@@ -1,9 +1,9 @@
-// swift-tools-version:6.1
+// swift-tools-version:5.3
 import PackageDescription
 
 struct PackageMetadata {
     static let version: String = "4.8.3"
-    static let checksum: String = "b53cc17671154f5ff4ba99165a8b9a6d677e8165715830b91cc1857634b33901"
+    static let checksum: String = "bc2c3c2434ef2895a0388ac3f16932242d3d3ac11805f810dbe7d7bce3bb27f6"
 }
 
 let package = Package(
